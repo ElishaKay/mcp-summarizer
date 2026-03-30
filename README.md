@@ -22,6 +22,10 @@ The summarization service is powered by [3MinTop](https://3min.top), an AI-power
 - Smart context preservation
 - Dynamic greeting resource for testing
 
+## Hosted deployment
+
+A hosted deployment is available on [Fronteir AI](https://fronteir.ai/mcp/0xshellming-mcp-summarizer).
+
 ## Getting Started
 
 1. Clone this repository
